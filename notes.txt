@@ -1,0 +1,3 @@
+#000000 – Black (background)
+#C9C7BE – Warm light gray / beige (main page background)
+#FFFFFF – White (text and highlights)
